@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo-List</title>
+    <link rel="stylesheet" href="./styel.css">
+</head>
+<body>
+    <main class="container" role="main">
+    <header>
+      <h1>To-Do List</h1>
+      <!--<p class="lead">A lightweight to-do list web app with JavaScript and localStorage.</p>-->
+    </header>
+    <section aria-labelledby="add-task">
+      <h2 id="add-task">Add a task</h2>
+      <form id="task-form" aria-label="Add new task">
+        <input id="task-input" type="text" placeholder="Add a task" aria-label="Task" required />
+        <button id="add-btn" type="submit" aria-label="Add task">Add</button>
+      </form>
+    </section>
+
+    <section aria-labelledby="tasks">
+      <h2 id="tasks">Your tasks</h2>
+      <ul id="task-list" aria-live="polite"></ul>
+    </section>
+  </main>
+    <script src="./script.js"></script>
+</body>
+</html>
